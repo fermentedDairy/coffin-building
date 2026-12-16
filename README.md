@@ -9,6 +9,7 @@ This repo is part of that story. It ties together two sibling projects below tha
 - **[fd-opencode-harness](https://github.com/fermentedDairy/fd-opencode-harness)** — A set of agents and skills to enhance and customize OpenCode, with the goal of running a local LLM-only software factory. This is the workflow layer: how you direct and automate the build process.
 
 - **[models](https://github.com/fermentedDairy/models)** — Infrastructure around replicable local LLMs and OpenCode config. This is the foundation layer: the models and their setup that power everything above.
+- **[fermentedDairy on Hugging Face](https://huggingface.co/fermentedDairy)** — Repackaged GGUF models can be found here for use with the local LLM setup.
 
 ## Test Projects 🚧
 
